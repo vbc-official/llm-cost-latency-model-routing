@@ -1,0 +1,17 @@
+{
+  "name": "llm-cost-latency-model-routing",
+  "displayName": "Tiered Model Routing, Prompt Caching, and Latency Optimization (Định tuyến Model phân tầng, Prompt Caching và tối ưu độ trễ)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/llm-cost-latency-model-routing",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Tiered Model Routing, Prompt Caching, and Latency Optimization | Định tuyến Model phân tầng, Prompt Caching và tối ưu độ trễ - Giảm chi phí suy luận LLM và độ trễ đuôi bằng bộ định",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply llm-cost-latency-model-routing (Định tuyến Model phân tầng, Prompt Caching và tối ưu độ trễ) to my current task",
+    "Validate inputs and checklist for llm-cost-latency-model-routing"
+  ]
+}
